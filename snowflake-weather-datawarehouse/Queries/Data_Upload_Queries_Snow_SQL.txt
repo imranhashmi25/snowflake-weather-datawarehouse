@@ -1,0 +1,25 @@
+	/* Connection SnowSQL */
+	snowsql -a LFHGQLQ-OK36156 -u imranhashmi
+
+	/*This is the connection string which we need to use */
+	snowsql -a LFHGQLQ-OK36156 -u imranhashmi -d DATA_DESIGN -s STAGING
+
+	/* Password */
+	Password 
+
+	/* Connect with Database */
+	USE DATABASE STAGINGB
+
+	put 'file:///D:/Snowflake/Yelp-JSON/yelp_academic_dataset_business.json' @json_stage AUTO_COMPRESS=True;
+	
+	put 'file:///D:/Snowflake/Yelp-JSON/yelp_academic_dataset_checkin.json' @json_stage AUTO_COMPRESS=True;
+	
+	put 'file:///D:/Snowflake/Yelp-JSON/yelp_academic_dataset_review.json' @json_stage AUTO_COMPRESS=True;
+	
+	put 'file:///D:/Snowflake/Yelp-JSON/yelp_academic_dataset_tip.json' @json_stage AUTO_COMPRESS=True;
+	
+	put 'file:///D:/Snowflake/Yelp-JSON/yelp_academic_dataset_user.json' @json_stage AUTO_COMPRESS=True;
+	
+	put 'file:///D:/Snowflake/Yelp-JSON/yelp_academic_dataset_covid_features.json' @json_stage AUTO_COMPRESS=True;
+	
+	
